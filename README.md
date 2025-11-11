@@ -1,1 +1,3 @@
-# data.g_1
+git init
+git config --global user.name "Your Name"
+git config --global user.email "youremail@example.com"
